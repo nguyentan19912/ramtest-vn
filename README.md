@@ -4,6 +4,12 @@
 
 Trang chủ: https://tanpc.net
 
+## Giao diện
+
+![Giao diện RamTest VN 1.8](images/ramtest-vn-1.8.jpeg)
+
+*RamTest VN 1.8: các nút mới **Test lại vùng lỗi**, **Chạy qua đêm**, **Thông tin tiệm** và ô **Bíp khi phát hiện lỗi**.*
+
 ## Tính năng chính
 
 - Kiểm tra RAM bằng nhiều thuật toán, phát hiện lỗi bit nhớ.
